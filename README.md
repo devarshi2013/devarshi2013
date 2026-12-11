@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Devarshi&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20%26%20Web3%20Developer&descAlignY=72&fontAlignY=38" width="100%" alt="Devarshi — Full-Stack & Web3 Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Devarshi&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20%C2%B7%20Web3%20Developer&descAlignY=72&fontAlignY=38" width="100%" alt="Devarshi — Full-Stack & Web3 Developer" />
 
 <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=Devarshi&backgroundColor=7c3aed&radius=50" width="110" alt="Tech avatar" />
 
